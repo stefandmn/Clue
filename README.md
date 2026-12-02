@@ -5,7 +5,7 @@ to provide you builtin functions like multimedia center, integrated webcam, mult
 networking pre-configurations (like Repeater, Router, Hotspot, etc.), etc., everything 
 out of the box, easy to be deployed and to use over **Kodi** media center.
 
-To install **Clue**  you need to download the installer image from [amsd.go.ro/clue](https://amsd.go.ro/clue),
+To install **Clue**  you need to download the installer image from repository,
 choosing the right image file corresponding to your RPi device version, write it on the SD 
 (or min SD) card, and connect RPi device through LAN port to your local network. The 
 installer doesn't require human interaction, and it will finish the installation process 
